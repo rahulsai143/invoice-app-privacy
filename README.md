@@ -1,17 +1,16 @@
 # Invoice App privacy site
 
-This folder is intentionally independent of the private application source. To
-publish it without operating a server:
+This folder is intentionally independent of the private application source. Its
+`index.html` is published from the public `rahulsai143/invoice-app-privacy`
+repository through GitHub Pages without an application server:
 
-1. Create a **public** GitHub repository named `invoice-app-privacy` under
-   `rahulsai143`.
-2. Copy `index.html` from this folder to the repository root.
-3. In repository settings, open **Pages**, select **Deploy from a branch**, and
-   select the root of `main`.
-4. Enforce HTTPS and verify the page without signing in at:
-   `https://rahulsai143.github.io/invoice-app-privacy/`
-5. Test the same URL in a private/incognito browser and from a second network.
-6. Enter the URL in Play Console and keep the in-app Privacy link identical.
+`https://rahulsai143.github.io/invoice-app-privacy/`
+
+After changing the policy, run `scripts/publish-privacy-site.ps1 -Publish` from
+the application repository. The publisher verifies the authenticated GitHub
+owner, updates only changed site files and keeps Pages on the root of `main`.
+Verify the result without signing in, preferably from a private browser and a
+second network, and keep the Play Console and in-app URL identical.
 
 Do not add application source, signing material, customer records, screenshots
 containing real records, analytics or third-party scripts to this repository.
